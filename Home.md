@@ -1,5 +1,9 @@
 # Dagbók um vinnslu verkefnis
 ### 18.4.2020
 Fyrsti vinnudagurinn er hafinn hjá mér þó að það hófst tveimur dögum síðan og ætti ekki að vera eins erfitt og lokaverkefni fyrri annarinnar nema í þetta sinn verð ég vinna í þessu nánast alveg hjálparlaust. <br>
-13:25(Setti upp verkefnalýsingu á Readme-skránna)
+* 13:25 (Setti upp verkefnalýsingu á Readme-skránna) <br>
+* 13:34 (Skilaði tengli á Innu) <br>
+Ég reyndi að skoða upptökuna af fundinum í síðasta tíma en það var ekki hægt - sennilega út af því að Gunnar gleymdi taka hana upp svo að ég lét hann vita í spjall-kassanum. <br>
+Ég gúgglaði um fjarstýrðan bíl fyrir Tinkercad -- m.ö.o. [remote control car tinkercad](https://www.tinkercad.com/things/6wKRPIUMx7l-copy-of-remote-control-car/editel)-- og tók afrit af hönnuninni vegna þess að hún leit nokkurn veginn út eins og hönnunin sem Gunnar sýndi okkur þó ég þarf nánari lýsingu á tenglunum samkvæmt fundinum. Þegar ég keyrði kóðann gleymdi ég að lesa hvernig skipunin fyrir fjarstýringuna virki og héldi að eitthvað væri að netinu áður en ég loks sá aðferðina. <br>
+Því miður dugar þessi hönnun ekki þar sem hún fylgir ekki eftir lýsingunni fyrir uppsetningu verkefnisins svo ég gúgglaði betur með [arduino car arduino remote tinkercad](https://www.tinkercad.com/things/kZyshaBJLYA-copy-of-arduino-car-l293d-model-ii-with-ir-remote-control/editel?tenant=circuits) en breytti því síðan í [arduino car arduino remote tinkercad supersonic sensor](https://www.tinkercad.com/things/4rYNnPmun6f-copy-of-arduino-car-2wd/editel?tenant=circuits)
 
