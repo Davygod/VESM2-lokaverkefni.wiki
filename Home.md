@@ -14,4 +14,5 @@ Fyrsti vinnudagurinn er hafinn hjá mér þó að það hófst tveimur dögum s�
 Fyrir 3D-hönnunina þá þarf að vera hæfilegt pláss fyrir öllum hlutum tengt bílnum þ.e. Arduinoið, brauðbrettið, servó-mótorarnir, sonic-skynjarinn og rafhlaðan. <br><br>
 Ég get unnið við fjarstýringuna síðar en það má setja joystick eða breytiviðnám í stað fjóra takka en hún verður að hafa LCD-skjá til að sýna fjarlægðarmælinguna frá bílnum. <br><br>
 Gunnar minntist á tutorial um bíla en það verður ólíklegt að finna gögn sem passa fyrir kóðann sem eru þegar tilbúinn.<br>
-Hinsvegar sagði hann að það verði frí á fimmtudaginn vegna sumardeginum fyrsta þannig að hægt verður að finna tíma til að vinna við áfangann sem ég þarf virkilega aðstoð með þó ég verð að finna tíma til að vinna við þetta lokaverkefni líka.
+Hinsvegar sagði hann að það verði frí á fimmtudaginn vegna sumardeginum fyrsta þannig að hægt verður að finna tíma til að vinna við áfangann sem ég þarf virkilega aðstoð með þó ég verð að finna tíma til að vinna við þetta lokaverkefni líka.<br><br>
+Ég náði að setja um tengla fyrir öll svörin nema teikninguna með íhlutum og teikninguna án íhluta vegna þess að það þarf að fullklára öll verkefnin  sem eru á undan.
