@@ -8,3 +8,9 @@ Fyrsti vinnudagurinn er hafinn hjá mér þó að það hófst tveimur dögum s�
 Því miður dugar þessi hönnun ekki þar sem hún fylgir ekki eftir lýsingunni fyrir uppsetningu verkefnisins svo ég gúgglaði betur með [arduino car arduino remote tinkercad](https://www.tinkercad.com/things/kZyshaBJLYA-copy-of-arduino-car-l293d-model-ii-with-ir-remote-control/editel?tenant=circuits) en breytti því síðan í [arduino car arduino remote tinkercad supersonic sensor](https://www.tinkercad.com/things/4rYNnPmun6f-copy-of-arduino-car-2wd/editel?tenant=circuits) sem er ennþá líkari því sem Gunnar sýndi okkur en það vantar fjarstýringuna. <br>
 Ég leitaði eins vel og ég gat en fann ekkert um Arduino-fjarstýringu (þetta er slök þýðing fyrir þessu) þannig að ég þarf að heyra í Gunnari nánar um þetta verkefni í næsta fundi og vonandi mun hann taka hana upp í þetta sinn annars verð ég að gera það sjálfur. Ég verð þá að hafa upptökutakkann tilbúinn en þangað til verð ég að vinna við hvernig eigi að gera fjarstýringu úr brauðbretti.
 
+### 20.4.2020
+Það gekk ekki upp að taka upp fundinn því að allir hefðu farið yfir hana í svæðinu hvort eð er sem var ekki í boði þannig að ég varð að punkta niður í minnismiðaappi í tölvunni minni. <br><br> 
+Það fyrsta sem ég þarf að hugsa núna er að bíllinn virki samkvæmt verkefnalýsingunni - ég hef afrit af fullum kóða en það vantar sonicskynjara til þess að bæta við virknina að stoppa mótorona ef að bíllinn er í 50cm fjarlægð frá einhverju. <br><br>
+Fyrir 3D-hönnunina þá þarf að vera hæfilegt pláss fyrir öllum hlutum tengt bílnum þ.e. Arduinoið, brauðbrettið, servó-mótorarnir, sonic-skynjarinn og rafhlaðan. <br><br>
+Ég get unnið við fjarstýringuna síðar en það má setja joystick eða breytiviðnám í stað fjóra takka en hún verður að hafa LCD-skjá til að sýna fjarlægðarmælinguna frá bílnum. <br><br>
+Gunnar minntist á tutorial um bíla en það verður ólíklegt að finna gögn sem passa fyrir kóðann sem eru þegar tilbúinn.
