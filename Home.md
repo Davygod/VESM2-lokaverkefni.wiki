@@ -15,4 +15,5 @@ Fyrir 3D-hönnunina þá þarf að vera hæfilegt pláss fyrir öllum hlutum ten
 Ég get unnið við fjarstýringuna síðar en það má setja joystick eða breytiviðnám í stað fjóra takka en hún verður að hafa LCD-skjá til að sýna fjarlægðarmælinguna frá bílnum. <br><br>
 Gunnar minntist á tutorial um bíla en það verður ólíklegt að finna gögn sem passa fyrir kóðann sem eru þegar tilbúinn.<br>
 Hinsvegar sagði hann að það verði frí á fimmtudaginn vegna sumardeginum fyrsta þannig að hægt verður að finna tíma til að vinna við áfangann sem ég þarf virkilega aðstoð með þó ég verð að finna tíma til að vinna við þetta lokaverkefni líka.<br><br>
-Ég náði að setja um tengla fyrir öll svörin nema teikninguna með íhlutum og teikninguna án íhluta vegna þess að það þarf að fullklára öll verkefnin  sem eru á undan.
+Ég náði að setja um tengla fyrir öll svörin nema teikninguna með íhlutum og teikninguna án íhluta vegna þess að það þarf að fullklára öll verkefnin  sem eru á undan.<br>
+Ég fann kl. níu að kvöldi síðu sem hafði 3D-prentaðan bíl sem hafði sonic skynjara og restina af hinum pörtunum nema servó-mótor en teikningin ætti að vera góð upprifjun fyrir síðar.
