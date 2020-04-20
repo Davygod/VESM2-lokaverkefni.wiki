@@ -13,4 +13,5 @@ Fyrsti vinnudagurinn er hafinn hjá mér þó að það hófst tveimur dögum s�
 Það fyrsta sem ég þarf að hugsa núna er að bíllinn virki samkvæmt verkefnalýsingunni - ég hef afrit af fullum kóða en það vantar sonicskynjara til þess að bæta við virknina að stoppa mótorona ef að bíllinn er í 50cm fjarlægð frá einhverju. <br><br>
 Fyrir 3D-hönnunina þá þarf að vera hæfilegt pláss fyrir öllum hlutum tengt bílnum þ.e. Arduinoið, brauðbrettið, servó-mótorarnir, sonic-skynjarinn og rafhlaðan. <br><br>
 Ég get unnið við fjarstýringuna síðar en það má setja joystick eða breytiviðnám í stað fjóra takka en hún verður að hafa LCD-skjá til að sýna fjarlægðarmælinguna frá bílnum. <br><br>
-Gunnar minntist á tutorial um bíla en það verður ólíklegt að finna gögn sem passa fyrir kóðann sem eru þegar tilbúinn.
+Gunnar minntist á tutorial um bíla en það verður ólíklegt að finna gögn sem passa fyrir kóðann sem eru þegar tilbúinn.<br>
+Hinsvegar sagði hann að það verði frí á fimmtudaginn vegna sumardeginum fyrsta þannig að hægt verður að finna tíma til að vinna við áfangann sem ég þarf virkilega aðstoð með þó ég verð að finna tíma til að vinna við þetta lokaverkefni líka.
