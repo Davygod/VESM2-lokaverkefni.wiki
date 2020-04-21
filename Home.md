@@ -17,3 +17,6 @@ Gunnar minntist á tutorial um bíla en það verður ólíklegt að finna gögn
 Hinsvegar sagði hann að það verði frí á fimmtudaginn vegna sumardeginum fyrsta þannig að hægt verður að finna tíma til að vinna við áfangann sem ég þarf virkilega aðstoð með þó ég verð að finna tíma til að vinna við þetta lokaverkefni líka.<br><br>
 Ég náði að setja um tengla fyrir öll svörin nema teikninguna með íhlutum og teikninguna án íhluta vegna þess að það þarf að fullklára öll verkefnin  sem eru á undan.<br>
 Ég fann kl. níu að kvöldi síðu sem hafði 3D-prentaðan bíl sem hafði sonic skynjara og restina af hinum pörtunum nema servó-mótor en teikningin ætti að vera góð upprifjun fyrir síðar.
+
+###21.4.2020
+Ég mundi eftir hvernig eigi að vista 3D teikningu inn á GitHub en eyddi því síðan vegna þess að ég átti eftir að setja upp fjarstýringuna sem við erum ekki byrjaðir á.
