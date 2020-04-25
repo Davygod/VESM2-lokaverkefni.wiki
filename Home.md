@@ -20,3 +20,6 @@ Hinsvegar sagði hann að það verði frí á fimmtudaginn vegna sumardeginum f
 
 ###21.4.2020
 Ég mundi eftir hvernig eigi að vista 3D teikningu inn á GitHub en eyddi því síðan vegna þess að ég átti eftir að setja upp fjarstýringuna sem við erum ekki byrjaðir á.
+
+###25.4.2020
+Ég reyndi að gúggla eins vel og gat um fjarstýringu með lcd-skjá en flestar síðurnar höfðu raftæki sem fylgja ekki í settinu en Gunnar sagði okkur að hugsa um fjarstýringuna síðar en ég sendi honum skilaboð til öryggis.
