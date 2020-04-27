@@ -25,4 +25,4 @@ Hinsvegar sagði hann að það verði frí á fimmtudaginn vegna sumardeginum f
 Ég reyndi að gúggla eins vel og gat um fjarstýringu með lcd-skjá en flestar síðurnar höfðu raftæki sem fylgja ekki í settinu en Gunnar sagði okkur að hugsa um fjarstýringuna síðar en ég sendi honum skilaboð til öryggis.
 
 ###27.4.2020
-Ég mundi eftir að ég átti eftir að setja upp heimildirnar bæði fyrir afritið sem var í hæfi fyrir arduino-bílinn og 3d-teikninguna sem ég bjó til með því að afrita teikninguna en það tók sinn tíma í að finna þær og ég hafði áhyggjur um að byrja aftur frá grunni hefði mér mistekist.
+Ég mundi eftir að ég átti eftir að setja upp heimildirnar bæði fyrir afritið sem var í hæfi fyrir arduino-bílinn og 3d-teikninguna sem ég bjó til með því að afrita teikninguna en það tók sinn tíma í að finna þær og ég hafði áhyggjur um að byrja aftur frá grunni hefði mér mistekist. En svo komst ég að því að ég vistaði í möppu teikninguna þannig að þessi leit kom sér einungis að gagni með að hita mig upp fyrir tímann.
