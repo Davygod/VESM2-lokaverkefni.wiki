@@ -32,3 +32,6 @@ En sem sagt, Það sem mig vantar er uppsetning fyrir fjarstýringuna og tengja 
 ### 30.4.2020
 Ég hef áhyggjur um hvernig ég geti leyst þetta þegar tíminn er fallinn niður og síðasti tíminn verður á mánudaginn. Umsjónarkennarinn minn sagði samt að ég fékk fimm í heildareinkunn sem þýðir að ég stóð áfangann og ef ég fæ lága einkunn í lokaverkefninu þá þýðir það að ég mun bara hafa lága einkunn í áfanganum. Þetta þýðir samt ekki að ég megi hætta að halda áfram. Það hlýtur að vera einhver leið fyrir mig að búa þennan bíl til. Ég ætti að fara í einkakennslu í arduinokóðun í sumarfríinu. <br>
 Hins vegar tókst mér að finna afrit af teikningu fyrir arduino brauðbretti og lcd saman en það var líka hlutur með viftu. Það þýðir að ég er búinn að finna teikningu með íhluta og teikningu án íhluta. Ég gleymdi samt næstum því að setja upp síðuna sem ég fann í heimildir.
+
+### 3.5.2020
+Ég gleymdi að það átti að búa til sérhólf fyrir Arduino-kóðann svo ég bjó hana til meira en hálfníu að kvöldi, eftir að ég fjarlægði parta í TinkerCad-líkaninu sem var óþarfi. Mér gekk illa í seinasta verkefninu sem fjallaði um IC2, sem ég fékk 5 í einkunn fyrir, þannig að þó að ég nái að bæta við Master og Slave í kóðann mun það gera hann skýrari í lýsingu; allra síst virkni.
